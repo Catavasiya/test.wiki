@@ -33,7 +33,9 @@ Welcome to the test wiki!
 # [link](#1-this-is-my-header)
 3
 
-3
+[click on this link](#my-multi-word-header)
+
+# My Multi Word Header
 
 3
 
@@ -51,4 +53,4 @@ Welcome to the test wiki!
 
 
 
-# Элементы и прочая хрень
+# <a name="abcde">Элементы и прочая хрень</a>
