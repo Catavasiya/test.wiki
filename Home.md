@@ -30,7 +30,7 @@ Welcome to the test wiki!
 3
 
 3
-
+# [link](#1-this-is-my-header)
 3
 
 3
