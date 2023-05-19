@@ -49,4 +49,4 @@ Welcome to the test wiki!
 
 3
 
-# <a name="elements">Элементы (стало)</a>
+# <a name="elements_and_others">Элементы (стало)</a>
