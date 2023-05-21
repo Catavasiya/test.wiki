@@ -1,7 +1,8 @@
 # Custom TOC
 * [Home][home]
 <details><summary>Вжух</summary> 
-   * [Technical documentation][techdocs]
+   
+    * [Technical documentation][techdocs]
      <details><summary>Вжух2</summary> 
 
      * [User manual][usermanual]
