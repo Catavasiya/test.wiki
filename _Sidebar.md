@@ -5,6 +5,7 @@
    * [Technical documentation][techdocs]
    * [User manual][usermanual]
 </details>
+
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
