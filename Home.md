@@ -1,51 +1,33 @@
-Welcome to the test wiki!
-# Элементы (было)
-2
-3
+Русская справка
+* [Общая информация о клиенте](https://github.com/Catavasiya/test/wiki/Page) 
+* [Общая информация о клиенте2](https://github.com/Catavasiya/test/wiki/Страница) 
+* [Видеогайд по "Типичная война"](https://www.youtube.com/watch?v=wWzfMmrS3PU)
+* [Видеогайд по "Закладки"](https://www.youtube.com/watch?v=kTBaVG3hL_U&t=181s)
+* [Видеогайд по "Экспорту-импорту Закладок"](https://www.youtube.com/watch?v=28OB7SpSF6U)
+* [Описание пользовательских скриптов](https://github.com/fedorovvl/tso_client/wiki/Описание-пользовательских-скриптов) 
+* [Клиент для Android](https://github.com/fedorovvl/tso_client/wiki/Клиент-для-Android-а) 
+* [Клиент для Linux](https://github.com/fedorovvl/tso_client/wiki/Клиент-для-Linux) 
+* [Клиент и подсветка для Mac](https://github.com/fedorovvl/tso_client/wiki/Клиент-и-подсветка-для-Mac)
+* [Техработы и upstream SWF](https://github.com/fedorovvl/tso_client/wiki/Техработы-и-upstream-SWF) - с версии 1.5.4.4 неактуально
 
-3
+English wiki
+* [Main info and client.exe parameters](https://github.com/fedorovvl/tso_client/wiki/Main-info)
+* [Video guide about MUNDANE WARFARE made for ARCTIC EXPLOSION](https://www.youtube.com/watch?v=7JDEcaH1LmA)
+* [Advanced video guide about MUNDANE WARFARE made for TRAITORS - using SHORTCUTS, movement generals, etc](https://www.youtube.com/watch?v=CdZ-7R7bxZM)
+* [Video guide about IMPORT/EXPORT feature for client's MUNDANE WARFARE and SHORTCUTS](https://www.youtube.com/watch?v=G7-z5uWCXds)
+* [Troubleshooting](https://github.com/fedorovvl/tso_client/wiki/Troubleshooting)
+* [User scripts description](https://github.com/fedorovvl/tso_client/wiki/User-scripts-description) 
+* [Maintenance and upstream SWF](https://github.com/fedorovvl/tso_client/wiki/Maintenance-and-upstream-SWF) - not in use from version 1.5.4.4
 
-3
+Deutsches Wiki
+* [Allgemeine Informationen und Anleitungen](https://github.com/fedorovvl/tso_client/wiki/Allgemeine-Informationen) 
 
-3
+Wiki española
+* [Información y parámetros de arranque](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general)
+* [Descripción de Userscripts](https://github.com/fedorovvl/tso_client/wiki/Descripci%C3%B3n-de-Userscripts)
+* [Cómo jugar Settlers en dispositivos Android](https://github.com/fedorovvl/tso_client/wiki/C%C3%B3mo-jugar-Settlers-en-dispositivos-Android)
 
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-# <a name="elements_and_others">Элементы (стало)</a>
+Discord servers
+* Сервер гильдии Дворяне (RU) https://discord.com/invite/GyVvbpW 
+* A separate channel of Dvoriane's RU server for english speaking players - https://discord.gg/jQZnNAXg99
+* Settlers - Hispano (ES) https://discord.gg/Gkt2DYtUyn
