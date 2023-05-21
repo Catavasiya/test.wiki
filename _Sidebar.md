@@ -1,12 +1,11 @@
 # Custom TOC
 * [Home][home]
-<details><summary>Вжух</summary> 
-   
-    * [Technical documentation][techdocs]
-    
-    <details><summary>Вжух2</summary> 
+<details><summary>Вжух</summary>
 
-     * [User manual][usermanual]
+ * [Technical documentation][techdocs]
+ *<details><summary>Вжух2</summary>
+
+ * [User manual][usermanual]
 </details>
 </details>
 
